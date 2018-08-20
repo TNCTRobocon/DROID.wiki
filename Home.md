@@ -1,4 +1,4 @@
-Welcome to the DROID wiki!
+Welcome to the DROID wiki!<br>
 ここではモタドラのコマンドの説明を記入しておきます。<br>
 ・sel address ：機能はアドレスが一致した時に命令を受け取るようになるコマンドです。addressの値は16～32です。<br>
 ・reboot:再起動します。<br>
